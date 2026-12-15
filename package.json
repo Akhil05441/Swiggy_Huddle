@@ -5,6 +5,7 @@
   "description": "Swiggy Huddle — Campus Group Ordering via Swiggy MCP (Food for Thought 2.0)",
   "scripts": {
     "dev": "concurrently -n SERVER,CLIENT -c yellow,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm install --include=dev && npm --prefix server install --include=dev && npm --prefix client install --include=dev",
     "build": "npm --prefix server run build && npm --prefix client run build",
     "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
     "start": "npm --prefix server run start"

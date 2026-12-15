@@ -76,7 +76,11 @@ class MemoryOAuthProvider implements OAuthClientProvider {
 
   get redirectUrl(): string {
     const port = process.env.PORT || '4000';
-    return `http://localhost:${port}/api/mcp/oauth/callback?server=${this.serverKind}`;
+    const baseUrl =
+      process.env.PUBLIC_URL?.replace(/\/$/, '') ||
+      process.env.RENDER_EXTERNAL_URL?.replace(/\/$/, '') ||
+      `http://localhost:${port}`;
+    return `${baseUrl}/api/mcp/oauth/callback?server=${this.serverKind}`;
   }
 
   get clientMetadata(): OAuthClientMetadata {

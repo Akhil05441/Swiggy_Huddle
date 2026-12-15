@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: swiggy-huddle
+    runtime: node
+    plan: free
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SWIGGY_FOOD_MCP_URL
+        value: https://mcp.swiggy.com/food
+      - key: SWIGGY_DINEOUT_MCP_URL
+        value: https://mcp.swiggy.com/dineout
+      - key: SWIGGY_MCP_DRY_RUN_DEFAULT
+        value: "true"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: SWIGGY_MCP_TOKEN
+        sync: false
