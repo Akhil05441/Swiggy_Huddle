@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #121212;
+    background-color: #f3ece0;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #fc8019;
+    outline-offset: 2px;
+  }
+}
+
+.bg-cream-dots {
+  background-color: #f3ece0;
+  background-image: radial-gradient(rgba(18, 18, 18, 0.14) 1.2px, transparent 1.2px);
+  background-size: 16px 16px;
+}
+
+.bg-dark-dots {
+  background-color: #121212;
+  background-image: radial-gradient(rgba(200, 245, 96, 0.14) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+
+.font-display {
+  font-family: 'Arial Black', Impact, Arial, sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.brutal-card {
+  border: 2px solid #121212;
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 #121212;
+}
+
+.brutal-card-dark {
+  border: 2px solid #c8f560;
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 #c8f560;
+}
+
+.brutal-card-white-on-dark {
+  border: 2px solid #ffffff;
+  border-radius: 18px;
+  box-shadow: 4px 4px 0 #c8f560;
+}
+
+.brutal-btn {
+  border: 2px solid #121212;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #121212;
+  min-height: 44px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.brutal-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #121212;
+}
+
+.brutal-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #121212;
+}
+
+.brutal-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.brutal-btn-lime-on-dark {
+  border: 2px solid #c8f560;
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 #c8f560;
+  min-height: 44px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.brutal-btn-lime-on-dark:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #c8f560;
+}
+
+.brutal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 2px solid #121212;
+  border-radius: 9999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  line-height: 1.1;
+}
+
+.brutal-input {
+  border: 2px solid #121212;
+  border-radius: 14px;
+  background-color: #ffffff;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Custom neo-brutalist range slider */
+input[type='range'].brutal-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  background: #ffffff;
+  border: 2px solid #121212;
+  border-radius: 999px;
+}
+
+input[type='range'].brutal-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #fc8019;
+  border: 2px solid #121212;
+  box-shadow: 2px 2px 0 #121212;
+  cursor: pointer;
+}
